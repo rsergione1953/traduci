@@ -34,7 +34,7 @@ body {
       transparent 1px,
       transparent 28px
     );
-  padding: 14px;
+  padding: 8px;
   display: flex;
   justify-content: center;
   align-items: flex-start;
@@ -45,37 +45,37 @@ body {
   max-width: 560px;
   background: var(--carta);
   border: 2px solid var(--bordo);
-  border-radius: 18px;
-  padding: 18px;
+  border-radius: 16px;
+  padding: 12px 14px;
   box-shadow:
-    0 10px 24px rgba(43, 33, 24, 0.14),
+    0 8px 20px rgba(43, 33, 24, 0.14),
     inset 0 2px 0 rgba(255, 255, 255, 0.9);
 }
 
 .intestazione {
   display: flex;
   align-items: center;
-  gap: 13px;
-  padding-bottom: 12px;
+  gap: 10px;
+  padding-bottom: 8px;
   border-bottom: 1px solid #dfd2bc;
-  margin-bottom: 13px;
+  margin-bottom: 9px;
 }
 
 .icona-3d {
-  width: 54px;
-  height: 54px;
-  border-radius: 14px;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
   background: linear-gradient(145deg, #6b533b, #3e2e1f);
   color: #fff8eb;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 15px;
+  font-size: 13px;
   font-weight: 700;
   flex-shrink: 0;
   box-shadow:
-    0 5px 0 #261b12,
-    0 8px 14px rgba(0, 0, 0, 0.22),
+    0 4px 0 #261b12,
+    0 6px 10px rgba(0, 0, 0, 0.2),
     inset 0 1px 1px rgba(255, 255, 255, 0.45);
   border: 1px solid #7d6348;
 }
@@ -94,35 +94,35 @@ body {
 
 .titolo-area h1 {
   margin: 0;
-  font-size: 19px;
-  line-height: 1.2;
+  font-size: 17px;
+  line-height: 1.15;
 }
 
 .badge-toolbox {
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.5px;
   color: #4f3c28;
   background: #efe3ce;
   border: 1px solid #cbb798;
-  padding: 3px 8px;
-  border-radius: 8px;
+  padding: 2px 7px;
+  border-radius: 7px;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
 }
 
 .titolo-area p {
-  margin: 4px 0 0;
-  font-size: 13px;
+  margin: 2px 0 0;
+  font-size: 12px;
   color: var(--morbido);
 }
 
 .vani {
   display: flex;
-  gap: 6px;
-  margin-bottom: 15px;
-  padding: 5px;
-  border-radius: 14px;
+  gap: 5px;
+  margin-bottom: 10px;
+  padding: 4px;
+  border-radius: 12px;
   background: #f2e8d5;
   border: 1px solid #d8c8ae;
   box-shadow: inset 0 2px 4px rgba(43, 33, 24, 0.08);
@@ -130,13 +130,13 @@ body {
 
 .btn-vano {
   flex: 1;
-  padding: 9px 4px;
+  padding: 7px 4px;
   font-size: 12px;
   font-weight: 700;
   color: var(--morbido);
   background: transparent;
   border: 1px solid transparent;
-  border-radius: 10px;
+  border-radius: 9px;
   cursor: pointer;
 }
 
@@ -144,7 +144,7 @@ body {
   color: #fffdf9;
   background: linear-gradient(180deg, #6b533b, #463524);
   border-color: #7d6348;
-  box-shadow: 0 3px 0 #281e14, 0 4px 8px rgba(0, 0, 0, 0.16);
+  box-shadow: 0 2px 0 #281e14, 0 3px 6px rgba(0, 0, 0, 0.16);
 }
 
 .pannello-vano {
@@ -158,18 +158,18 @@ body {
 .comandi {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 13px;
+  gap: 8px;
+  margin-bottom: 9px;
 }
 
 .btn-3d {
-  flex: 1 1 130px;
-  padding: 12px 14px;
-  font-size: 14px;
+  flex: 1 1 110px;
+  padding: 10px 10px;
+  font-size: 13px;
   font-weight: 700;
   color: #ffffff;
   border: none;
-  border-radius: 12px;
+  border-radius: 11px;
   cursor: pointer;
   text-align: center;
   text-shadow: 0 1px 1px rgba(0, 0, 0, 0.35);
@@ -182,36 +182,36 @@ body {
 
 .btn-avvia {
   background: linear-gradient(180deg, var(--accento-chiaro), var(--accento));
-  box-shadow: 0 5px 0 #25473b, 0 8px 14px rgba(37, 71, 59, 0.25);
+  box-shadow: 0 4px 0 #25473b, 0 6px 10px rgba(37, 71, 59, 0.22);
 }
 
 .btn-ferma {
   background: linear-gradient(180deg, var(--stop-chiaro), var(--stop));
-  box-shadow: 0 5px 0 #66241e, 0 8px 14px rgba(102, 36, 30, 0.22);
+  box-shadow: 0 4px 0 #66241e, 0 6px 10px rgba(102, 36, 30, 0.2);
 }
 
 .btn-risposta {
   background: linear-gradient(180deg, var(--risposta-chiaro), var(--risposta));
-  box-shadow: 0 5px 0 #4d341c, 0 8px 14px rgba(77, 52, 28, 0.22);
+  box-shadow: 0 4px 0 #4d341c, 0 6px 10px rgba(77, 52, 28, 0.2);
 }
 
 .btn-foto {
   background: linear-gradient(180deg, var(--voce-on-chiaro), var(--voce-on));
-  box-shadow: 0 5px 0 #1e425e, 0 8px 14px rgba(30, 66, 94, 0.22);
+  box-shadow: 0 4px 0 #1e425e, 0 6px 10px rgba(30, 66, 94, 0.2);
 }
 
 .btn-chiaro,
 .btn-etichetta-foto {
   flex: 0 0 auto;
-  padding: 12px 14px;
+  padding: 10px 12px;
   font-size: 13px;
   font-weight: 700;
   color: var(--testo);
   background: linear-gradient(180deg, #f6efe2, #e2d5be);
   border: 1px solid var(--bordo);
-  border-radius: 12px;
+  border-radius: 11px;
   cursor: pointer;
-  box-shadow: 0 4px 0 #b39d7b;
+  box-shadow: 0 3px 0 #b39d7b;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -219,22 +219,22 @@ body {
 
 .btn-chiaro:active,
 .btn-etichetta-foto:active {
-  transform: translateY(3px);
+  transform: translateY(2px);
 }
 
 .box-camera {
-  padding: 10px;
-  border-radius: 14px;
+  padding: 8px;
+  border-radius: 12px;
   background: #f2e8d5;
   border: 1px solid #cbb798;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .box-camera video {
   width: 100%;
-  max-height: 240px;
+  max-height: 220px;
   object-fit: cover;
-  border-radius: 10px;
+  border-radius: 9px;
   background: #1f1914;
   display: block;
 }
@@ -244,8 +244,8 @@ body {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding: 12px 14px;
-  border-radius: 12px;
+  padding: 10px 12px;
+  border-radius: 11px;
   background: #f5ede0;
   border: 1px solid #d8c8ae;
 }
@@ -256,29 +256,29 @@ body {
 }
 
 .btn-voce {
-  padding: 8px 14px;
+  padding: 7px 13px;
   font-size: 13px;
   font-weight: 700;
   color: #ffffff;
   border: none;
-  border-radius: 10px;
+  border-radius: 9px;
   cursor: pointer;
 }
 
 .btn-voce.attiva {
   background: linear-gradient(180deg, var(--voce-on-chiaro), var(--voce-on));
-  box-shadow: 0 4px 0 #1e425e;
+  box-shadow: 0 3px 0 #1e425e;
 }
 
 .btn-voce.spenta {
   background: linear-gradient(180deg, #9c8c78, #756756);
-  box-shadow: 0 4px 0 #4d4337;
+  box-shadow: 0 3px 0 #4d4337;
 }
 
 .selettore-lingua {
   width: 100%;
-  padding: 10px 12px;
-  font-size: 15px;
+  padding: 9px 11px;
+  font-size: 14px;
   font-weight: 600;
   color: var(--testo);
   background: #fffdf9;
@@ -288,40 +288,44 @@ body {
 }
 
 .nota {
-  font-size: 13px;
+  font-size: 12px;
   color: var(--morbido);
-  margin: 8px 0 12px;
-  line-height: 1.4;
+  margin: 6px 0 10px;
+  line-height: 1.35;
 }
 
 .separatore-leggero {
   border-top: 1px dashed #dfd2bc;
-  margin: 14px 0;
+  margin: 9px 0;
 }
 
 .blocco {
-  margin-bottom: 13px;
+  margin-bottom: 8px;
 }
 
 .etichetta {
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.4px;
   color: var(--morbido);
-  margin-bottom: 6px;
+  margin-bottom: 4px;
   display: block;
 }
 
+/* Finestre di dialogo compatte con scorrimento interno */
 .riquadro {
-  min-height: 64px;
-  padding: 12px;
-  border-radius: 12px;
+  height: 54px;
+  min-height: 54px;
+  max-height: 54px;
+  overflow-y: auto;
+  padding: 8px 10px;
+  border-radius: 10px;
   background: #fffdf9;
   border: 1px solid #d5c7b0;
-  font-size: 17px;
-  line-height: 1.4;
-  box-shadow: inset 0 2px 5px rgba(43, 33, 24, 0.08);
+  font-size: 15px;
+  line-height: 1.35;
+  box-shadow: inset 0 2px 4px rgba(43, 33, 24, 0.08);
 }
 
 .riquadro-it {
@@ -332,17 +336,21 @@ body {
 
 .campo-risposta {
   width: 100%;
-  min-height: 60px;
-  padding: 12px;
-  border-radius: 12px;
+  height: 52px;
+  min-height: 52px;
+  max-height: 52px;
+  overflow-y: auto;
+  padding: 8px 10px;
+  border-radius: 10px;
   background: #fffdf9;
   border: 1px solid #d5c7b0;
   font-family: inherit;
-  font-size: 16px;
+  font-size: 15px;
+  line-height: 1.35;
   color: var(--testo);
-  resize: vertical;
-  box-shadow: inset 0 2px 5px rgba(43, 33, 24, 0.08);
-  margin-bottom: 10px;
+  resize: none;
+  box-shadow: inset 0 2px 4px rgba(43, 33, 24, 0.08);
+  margin-bottom: 8px;
 }
 
 .riquadro-risposta {
@@ -351,47 +359,54 @@ body {
   font-weight: 600;
 }
 
+/* Nel vano Scritte lasciamo un po' più di respiro per leggere testi lunghi */
+#sezioneScritte .riquadro {
+  height: auto;
+  min-height: 64px;
+  max-height: 130px;
+}
+
 .scheda-guida {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 
 .passo-guida {
-  padding: 12px 14px;
-  border-radius: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
   background: #fffdf9;
   border: 1px solid #d5c7b0;
-  box-shadow: 0 2px 6px rgba(43, 33, 24, 0.06);
+  box-shadow: 0 2px 5px rgba(43, 33, 24, 0.06);
 }
 
 .passo-guida strong {
   display: block;
-  font-size: 15px;
+  font-size: 14px;
   color: #3e2e1f;
-  margin-bottom: 4px;
+  margin-bottom: 3px;
 }
 
 .passo-guida p {
   margin: 0;
-  font-size: 15px;
-  line-height: 1.45;
+  font-size: 14px;
+  line-height: 1.4;
   color: var(--testo);
 }
 
 .stato {
-  font-size: 13px;
+  font-size: 12px;
   color: var(--morbido);
-  margin-top: 6px;
+  margin-top: 4px;
   text-align: center;
 }
 
 .pie-pagina {
-  margin-top: 14px;
-  padding-top: 10px;
+  margin-top: 8px;
+  padding-top: 7px;
   border-top: 1px dashed #d8cbb6;
   display: flex;
   justify-content: space-between;
-  font-size: 12px;
+  font-size: 11px;
   color: var(--morbido);
 }
