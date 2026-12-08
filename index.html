@@ -78,6 +78,7 @@
         <button id="btnApriCamera" class="btn-3d btn-foto" type="button">Inquadra dal vivo</button>
         <label class="btn-chiaro btn-etichetta-foto" for="inputFotoScritta">Scatta / Scegli foto</label>
         <input id="inputFotoScritta" type="file" accept="image/*" capture="environment" style="display: none;" />
+        <button id="btnPulisciScritte" class="btn-chiaro" type="button">Pulisci</button>
       </div>
 
       <div id="boxCameraLive" class="box-camera" style="display: none;">
@@ -89,14 +90,14 @@
         </div>
       </div>
 
-      <div class="blocco" style="margin-top: 12px;">
+      <div class="blocco" style="margin-top: 10px;">
         <span id="lblScrittaOrig" class="etichetta">Testo letto dalla scritta</span>
-        <div id="testoScrittaOriginale" class="riquadro">Nessuna scritta rilevata.</div>
+        <div id="testoScrittaOriginale" class="riquadro riquadro-scritta">Nessuna scritta rilevata.</div>
       </div>
 
       <div class="blocco">
         <span id="lblScrittaTrad" class="etichetta">Traduzione scritta</span>
-        <div id="testoScrittaTradotta" class="riquadro riquadro-it">La traduzione apparirà qui...</div>
+        <div id="testoScrittaTradotta" class="riquadro riquadro-it riquadro-scritta">La traduzione apparirà qui...</div>
       </div>
     </section>
 
@@ -153,8 +154,8 @@
     <div id="stato" class="stato">Pronto · Ultima impostazione in memoria</div>
 
     <footer class="pie-pagina">
-      <span>   Progetto open source</span>
-      <span>SPsoft Versione 1.1   </span>
+      <span>Progetto open source</span>
+      <span>SPsoft</span>
     </footer>
   </main>
 

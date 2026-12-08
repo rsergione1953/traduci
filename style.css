@@ -319,6 +319,7 @@ body {
   min-height: 54px;
   max-height: 54px;
   overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
   padding: 8px 10px;
   border-radius: 10px;
   background: #fffdf9;
@@ -340,6 +341,7 @@ body {
   min-height: 52px;
   max-height: 52px;
   overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
   padding: 8px 10px;
   border-radius: 10px;
   background: #fffdf9;
@@ -359,11 +361,15 @@ body {
   font-weight: 600;
 }
 
-/* Nel vano Scritte lasciamo un po' più di respiro per leggere testi lunghi */
-#sezioneScritte .riquadro {
-  height: auto;
-  min-height: 64px;
-  max-height: 130px;
+/* Riquadri del vano Scritte con altezza fissa e scorrimento interno affidabile */
+.riquadro-scritta {
+  height: 92px;
+  min-height: 92px;
+  max-height: 92px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  white-space: pre-wrap;
+  word-break: break-word;
 }
 
 .scheda-guida {
