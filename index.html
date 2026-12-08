@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#6b533b" />
+  <title>Toolbox Traduttore</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icon-192.png" sizes="192x192" type="image/png" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="cornice">
+    <header class="intestazione">
+      <div class="icona-3d" aria-hidden="true">IT&harr;DE</div>
+      <div class="titolo-area">
+        <div class="riga-titolo">
+          <h1>Traduttore Vocale</h1>
+          <span class="badge-toolbox">Toolbox</span>
+        </div>
+        <p id="sottotitoloContesto">Germania · Tu in Italiano &harr; Tedesco</p>
+      </div>
+    </header>
+
+    <nav class="vani" aria-label="Vani della cassetta degli attrezzi">
+      <button id="tabDialogo" class="btn-vano attiva" type="button">Dialogo</button>
+      <button id="tabScritte" class="btn-vano" type="button">Scritte</button>
+      <button id="tabImpostazioni" class="btn-vano" type="button">Impostazioni</button>
+      <button id="tabGuida" class="btn-vano" type="button">Guida</button>
+    </nav>
+
+    <!-- VANO 1: DIALOGO -->
+    <section id="sezioneDialogo" class="pannello-vano attiva">
+      <div class="comandi">
+        <button id="btnAscolta" class="btn-3d btn-avvia" type="button">Ascolta (Tedesco)</button>
+        <button id="btnFerma" class="btn-3d btn-ferma" type="button">Ferma</button>
+        <button id="btnPulisci" class="btn-chiaro" type="button">Pulisci</button>
+      </div>
+
+      <div class="blocco">
+        <span id="lblAscolto" class="etichetta">L'altro parla (Tedesco)</span>
+        <div id="testoInterlocutore" class="riquadro">Premi "Ascolta" per capire chi parla.</div>
+      </div>
+
+      <div class="blocco">
+        <span class="etichetta">Traduzione (Italiano)</span>
+        <div id="testoTradottoIt" class="riquadro riquadro-it">La traduzione in italiano apparirà qui...</div>
+      </div>
+
+      <div class="separatore-leggero"></div>
+
+      <div class="blocco">
+        <span class="etichetta">La tua risposta (Italiano)</span>
+        <textarea id="inputRisposta" class="campo-risposta" placeholder="Premi Parla in IT oppure scrivi..."></textarea>
+
+        <div class="comandi" style="margin-bottom: 10px;">
+          <button id="btnParlaIt" class="btn-chiaro" type="button">Parla in IT</button>
+          <button id="btnTraduciRisposta" class="btn-3d btn-risposta" type="button">Traduci in Tedesco</button>
+        </div>
+
+        <span id="lblRispostaTradotta" class="etichetta">Risposta tradotta (Tedesco)</span>
+        <div id="testoRispostaTradotta" class="riquadro riquadro-risposta">La tua risposta tradotta apparirà qui...</div>
+      </div>
+    </section>
+
+    <!-- VANO 2: SCRITTE -->
+    <section id="sezioneScritte" class="pannello-vano">
+      <div class="blocco">
+        <label for="selDirezioneScritta" class="etichetta">Direzione traduzione scritta</label>
+        <select id="selDirezioneScritta" class="selettore-lingua">
+          <option value="verso_it" selected>Da Tedesco &rarr; Italiano (leggi cartello straniero)</option>
+          <option value="da_it">Da Italiano &rarr; Tedesco (mostra testo tradotto)</option>
+        </select>
+      </div>
+
+      <div class="comandi">
+        <button id="btnApriCamera" class="btn-3d btn-foto" type="button">Inquadra dal vivo</button>
+        <label class="btn-chiaro btn-etichetta-foto" for="inputFotoScritta">Scatta / Scegli foto</label>
+        <input id="inputFotoScritta" type="file" accept="image/*" capture="environment" style="display: none;" />
+      </div>
+
+      <div id="boxCameraLive" class="box-camera" style="display: none;">
+        <video id="videoCamera" autoplay playsinline muted></video>
+        <canvas id="canvasScatto" style="display: none;"></canvas>
+        <div class="comandi" style="margin-top: 10px; margin-bottom: 0;">
+          <button id="btnCatturaFrame" class="btn-3d btn-avvia" type="button">Leggi scritta inquadrata</button>
+          <button id="btnChiudiCamera" class="btn-3d btn-ferma" type="button">Chiudi camera</button>
+        </div>
+      </div>
+
+      <div class="blocco" style="margin-top: 12px;">
+        <span id="lblScrittaOrig" class="etichetta">Testo letto dalla scritta</span>
+        <div id="testoScrittaOriginale" class="riquadro">Nessuna scritta rilevata.</div>
+      </div>
+
+      <div class="blocco">
+        <span id="lblScrittaTrad" class="etichetta">Traduzione scritta</span>
+        <div id="testoScrittaTradotta" class="riquadro riquadro-it">La traduzione apparirà qui...</div>
+      </div>
+    </section>
+
+    <!-- VANO 3: IMPOSTAZIONI -->
+    <section id="sezioneImpostazioni" class="pannello-vano">
+      <div class="blocco">
+        <label for="selLingua" class="etichetta">Contesto / Lingua dell'interlocutore</label>
+        <select id="selLingua" class="selettore-lingua">
+          <option value="de|de-DE|de-DE|Tedesco|Germania" selected>Germania · Tedesco (DE)</option>
+          <option value="en|en-US|en-US|Inglese|Paesi anglofoni">Inglese (EN)</option>
+          <option value="fr|fr-FR|fr-FR|Francese|Francia">Francia · Francese (FR)</option>
+          <option value="es|es-ES|es-ES|Spagnolo|Spagna">Spagna · Spagnolo (ES)</option>
+        </select>
+        <p class="nota">Resta salvata in memoria: tu parli in <strong>Italiano</strong>, l'app traduce nei due sensi.</p>
+      </div>
+
+      <div class="riga-opzione">
+        <span>Lettura vocale automatica</span>
+        <button id="btnVoce" class="btn-voce attiva" type="button" aria-pressed="true">Voce: ON</button>
+      </div>
+
+      <div class="blocco" style="margin-top: 14px;">
+        <label for="selVoceCalda" class="etichetta">Timbro e ritmo della voce</label>
+        <select id="selVoceCalda" class="selettore-lingua">
+          <option value="calda" selected>Calda e pacata (consigliata)</option>
+          <option value="morbida">Molto morbida e lenta</option>
+          <option value="standard">Naturale standard</option>
+        </select>
+        <p class="nota">Regola ritmo e tono per evitare l'effetto metallico o troppo frettoloso.</p>
+      </div>
+    </section>
+
+    <!-- VANO 4: GUIDA SEMPLICISSIMA MULTILINGUA -->
+    <section id="sezioneGuida" class="pannello-vano">
+      <div class="blocco">
+        <label for="selLinguaGuida" class="etichetta">Lingua del manuale / Guide language</label>
+        <select id="selLinguaGuida" class="selettore-lingua">
+          <option value="it" selected>Italiano (IT)</option>
+          <option value="de">Deutsch — Tedesco (DE)</option>
+          <option value="en">English — Inglese (EN)</option>
+          <option value="fr">Français — Francese (FR)</option>
+          <option value="es">Español — Spagnolo (ES)</option>
+        </select>
+      </div>
+
+      <div class="comandi">
+        <button id="btnLeggiGuida" class="btn-3d btn-foto" type="button">Ascolta le istruzioni</button>
+        <button id="btnFermaGuida" class="btn-chiaro" type="button">Stop voce</button>
+      </div>
+
+      <div id="contenutoGuida" class="scheda-guida"></div>
+    </section>
+
+    <div id="stato" class="stato">Pronto · Ultima impostazione in memoria</div>
+
+    <footer class="pie-pagina">
+      <span>Progetto open source</span>
+      <span>SPsoft</span>
+    </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
